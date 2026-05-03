@@ -1,0 +1,22 @@
+# 개인 매매 기록 / 실행 결과 (절대 커밋 금지)
+trading_history.db
+latest_analysis.json
+trade_log.txt
+
+# 로컬 설정
+.claude/
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# OS / 에디터
+.DS_Store
+.idea/
+.vscode/
